@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html, body{
+    font-family: 'Roboto' sans-serif;
+}
+img{
+    width: 100%;
+    display: block;
+}
+.main-w{
+    width: 100%;
+    height: auto;
+    position: inherit;
+    bottom: 0;
+    z-index: -100;
+    right: 0;
+    background-color: black;
+}
+.m-container{
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 0 auto;
+}
+.product-div{
+    margin: 1rem 1rem;
+    padding: 2rem 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: black;
+    border-radius: 3px;
+    column-gap: 10px;
+}
+.product-div-left{
+    padding: 20px;
+}
+.product-div-right{
+    margin-left: 10px;
+    padding: 20px;
+    margin-top: 2rem;
+}
+.img-cont{
+    margin-top: 1px;
+    width: 400px;
+    height: 350px;
+    background-color: white;
+    border-radius: 2rem;
+    border: 1px solid pink;
+}
+.img-cont img{
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    height: 250px;
+    margin: 40px 50px;
+}
+.hover-cont{
+    height: 200px;
+    width: 500px;
+    display: flex;
+    /*flex-wrap: wrap;*/
+    align-items: center;
+    justify-content: center;
+    margin-top: 32px;
+}
+.hover-cont div{
+    height: 125px;
+    width: 125px;
+    background-color: white;
+    border: 2px solid yellow;
+    padding: 1rem;
+    border-radius: 3px;
+    margin: 0 4px 8px 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.active{
+    border-color: yellow!important;
+}
+.hover-cont div:hover{
+    border-color: red!important;
+}
+.hover-cont div img{
+    width: 119px;
+}
+.home-page{
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+.home-page a{
+    color: #fff;
+    overflow: hidden;
+    text-decoration: none;
+}
+.product-name{
+    font-size: 2.1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: red;
+}
+.product-price{
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    color: orange;
+}
+.pr-rating{
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+    color: pink;
+}
+.pr-rating span{
+    margin-right: 6px;
+    color: lightpink;
+}
+.pr-desc{
+    font-size: 1.2rem;    
+    font-weight: 18px;
+    line-height: 1.6;
+    font-weight: 900;
+    margin-top: 4px;
+    color: blue;
+}
+.btn-gr{
+    margin-top: 22px;
+}
+.btn-gr button{
+    display: inline-block;
+    font-size: 16px;
+    font-family: inherit;
+    text-transform: uppercase;
+    padding: 11px 10px;
+    color: purple;
+    cursor: pointer;
+    border-radius: 1rem;
+    border: 2px solid red;
+    transition: all 0.3s ease;
+}
+.btn-gr button span{
+    margin-right: 8px;
+}
+
+.add-to-card{
+    background-color: #ff9f00;
+    margin-right: 8px;
+}
+.add-to-card:hover{
+    background-color: #fff;
+    color: red;
+    border: 2px solid darkorchid;
+}
+.buy-now{
+    background-color: #0099ff;
+}
+.buy-now:hover{
+    background-color: #fff;
+    color: green;
+    border: 2px solid rgb(252, 248, 3);
+}
+
+.count{
+    color: white;
+    margin-top: 1rem;
+    border-radius: 2rem;
+    border: 0.1rem;
+    display: flex;
+    align-items: center;
+    max-height: 25px;
+    transition: max-height 0.5s;
+    overflow: hidden;
+}
+input{
+    width: 10%;
+    background: rgb(240, 224, 203);
+    color: red;
+    border-radius: 5rem;
+    font-size: 1rem;
+    border: 0;
+    outline: 0;
+    padding: 18px 15px;
+}
+h6{
+    font-size: 1.7rem;
+    color: white;
+    margin-top: 1rem;
+}
+
+::-webkit-scrollbar{
+    width: 0px;
+}
+
+@media screen and (max-width:992px) {
+    .product-div{
+        grid-template-columns: 100%;
+    }
+    .product-div-right{
+        text-align: center;
+    }
+    .pr-rating{
+        justify-content: center;
+    }
+    .pr-desc{
+        max-width: 400;
+        margin-right: auto;
+        margin-left: auto;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .btn-gr button{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
